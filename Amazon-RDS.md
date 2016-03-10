@@ -21,6 +21,8 @@ Storage size (GB) | Base performance (IOPS) | Maximum burst duration @ 3,000 IOP
 | 750 | 2,250 | 7,200 | 2,400 |
 |1,000|3,000 | Infinite | N/A |
 
+Disk에 대한 더 자세한 설명은 [여기](http://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/CHAP_Storage.html)에서 확인 가능하다.
+
 - **Maintenance Window** - 
 Postgres DB 업데이트나 Reboot이 필요한 경우 정해진 시간에 자동으로 실행되게 하는 옵션이다. DB 설정을 바로 수정할 필요가 없는 경우 
 새벽 시간대에로 window를 설정해두면 그 시간에 자동으로 설정을 변경하고 재부팅 된다.
