@@ -36,3 +36,10 @@ RDS 인스턴스를 생성할때 정하는 IOPS는 얼마만큼의 IOPS까지 �
 높은 IOPS로 설정하면 할수록 비용이 많이 비싸기 때문에 적은 IOPS로 먼저 설정해 두고 사용하는 IOPS를 모니터링 하면서 
 현재 서비스에 맞게 IOPS를 조정해 나가야한다.
 
+## Read Replica
+AWS RDS를 사용하는 여러가지 이유 중에 Read replica를 쉽게 생성하고 관리할 수 있다는 점이 있다. 만약 DB에서 통계를 내거나 
+하는 등의 많은 CPU를 요구하는 작업을 실제 서비스 DB(Master)에서 하는것이 아니라 동일하게 복사된 서버인 Read Replica(Slave) 
+서버에서 함으로써 서비스 DB의 부하를 주지 않으면서 원하는 작업을 할 수 있다.
+
+Read Replica를 생성하면 자동으로 변경 사항을 복제하며, 당연히 Write operation은 할 수 없다. Master DB에서 갑자기 많은 양의 
+변경 사항이 있거나, Read Replica 서버에 문제가 있는 상황에서 `Replica Lag`가 발생하게 되는데 이 수치를 낮게 유지하도록 해야 한다.
